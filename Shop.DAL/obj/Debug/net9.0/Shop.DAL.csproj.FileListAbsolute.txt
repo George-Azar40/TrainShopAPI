@@ -1,0 +1,14 @@
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.DAL\bin\Debug\net9.0\Shop.DAL.deps.json
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.DAL\bin\Debug\net9.0\Shop.DAL.runtimeconfig.json
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.DAL\bin\Debug\net9.0\Shop.DAL.dll
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.DAL\bin\Debug\net9.0\Shop.DAL.pdb
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.DAL\obj\Debug\net9.0\Shop.DAL.csproj.AssemblyReference.cache
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.DAL\obj\Debug\net9.0\Shop.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.DAL\obj\Debug\net9.0\Shop.DAL.AssemblyInfoInputs.cache
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.DAL\obj\Debug\net9.0\Shop.DAL.AssemblyInfo.cs
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.DAL\obj\Debug\net9.0\Shop.DAL.csproj.CoreCompileInputs.cache
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.DAL\obj\Debug\net9.0\Shop.DAL.dll
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.DAL\obj\Debug\net9.0\refint\Shop.DAL.dll
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.DAL\obj\Debug\net9.0\Shop.DAL.pdb
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.DAL\obj\Debug\net9.0\Shop.DAL.genruntimeconfig.cache
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.DAL\obj\Debug\net9.0\ref\Shop.DAL.dll

@@ -1,0 +1,15 @@
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.BLL\bin\Debug\net9.0\Shop.BLL.deps.json
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.BLL\bin\Debug\net9.0\Shop.BLL.dll
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.BLL\bin\Debug\net9.0\Shop.BLL.pdb
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.BLL\bin\Debug\net9.0\Shop.DAL.dll
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.BLL\bin\Debug\net9.0\Shop.DAL.pdb
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.BLL\obj\Debug\net9.0\Shop.BLL.csproj.AssemblyReference.cache
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.BLL\obj\Debug\net9.0\Shop.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.BLL\obj\Debug\net9.0\Shop.BLL.AssemblyInfoInputs.cache
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.BLL\obj\Debug\net9.0\Shop.BLL.AssemblyInfo.cs
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.BLL\obj\Debug\net9.0\Shop.BLL.csproj.CoreCompileInputs.cache
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.BLL\obj\Debug\net9.0\Shop.BLL.csproj.Up2Date
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.BLL\obj\Debug\net9.0\Shop.BLL.dll
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.BLL\obj\Debug\net9.0\refint\Shop.BLL.dll
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.BLL\obj\Debug\net9.0\Shop.BLL.pdb
+C:\Users\CRC\Desktop\george\Back-end\API\none\Shop\Shop.BLL\obj\Debug\net9.0\ref\Shop.BLL.dll

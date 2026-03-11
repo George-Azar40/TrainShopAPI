@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shop.PL", "Shop.PL\Shop.PL.csproj", "{1E0E8042-47CB-4CB5-B922-C04F227A1A63}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shop.DAL", "Shop.DAL\Shop.DAL.csproj", "{A8C9A1A9-B400-4605-84E9-1E18308D4EB4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Shop.BLL", "Shop.BLL\Shop.BLL.csproj", "{012CBF54-15A6-4B8E-AB10-B9FF06314A6B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1E0E8042-47CB-4CB5-B922-C04F227A1A63}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1E0E8042-47CB-4CB5-B922-C04F227A1A63}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1E0E8042-47CB-4CB5-B922-C04F227A1A63}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1E0E8042-47CB-4CB5-B922-C04F227A1A63}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A8C9A1A9-B400-4605-84E9-1E18308D4EB4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A8C9A1A9-B400-4605-84E9-1E18308D4EB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A8C9A1A9-B400-4605-84E9-1E18308D4EB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A8C9A1A9-B400-4605-84E9-1E18308D4EB4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{012CBF54-15A6-4B8E-AB10-B9FF06314A6B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{012CBF54-15A6-4B8E-AB10-B9FF06314A6B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{012CBF54-15A6-4B8E-AB10-B9FF06314A6B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{012CBF54-15A6-4B8E-AB10-B9FF06314A6B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A086A27E-11FC-480E-9635-6744747C7D4E}
+	EndGlobalSection
+EndGlobal
